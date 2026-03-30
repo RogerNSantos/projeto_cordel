@@ -1,0 +1,117 @@
+@charset "UTF-8";
+
+@font-face{
+    font-family: 'CordelEncarnado-Bold';
+    src: url('../fontes/CordelEncarnado-Bold.ttf') format('truetype');
+}
+
+@font-face{
+    font-family: 'CordelEncarnado-Italic';
+    src: url('../fontes/CordelEncarnado-Italic.ttf') format('truetype');
+}
+
+@font-face{
+    font-family: 'CordelEncarnado-Regular';
+    src: url('../fontes/CordelEncarnado-Regular.ttf') format('truetype');
+}
+
+@font-face{
+    font-family: 'CordelEncarnadoNormal-Regular';
+    src: url('../fontes/CordelEncarnadoNormal-Regular.ttf') format('truetype'); 
+}
+
+:root{
+    --fonte1: 'CordelEncarnado-Bold';
+    --fonte2: 'CordelEncarnado-Italic';
+    --fonte3: 'CordelEncarnado-Regular';
+    --fonte4: 'CordelEncarnadoNormal-Regular';
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-size: 1em;
+}
+
+html, body{
+    min-height: 100vh;
+    background-color: rgba(235, 222, 204, 0.575);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header{
+    background-color: rgba(65, 65, 65, 0.76);
+    color: aliceblue;
+    text-align: center;
+}
+
+header > h1{
+    padding-top: 30px;
+    font-variant: small-caps;
+    font-family: var(--fonte1);  
+    font-size: 5vw;     
+}
+
+header > p{
+    padding-bottom: 30px;
+}
+
+a{
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+section > p{
+    padding-bottom: 2em;
+}
+
+section{
+    padding-top: 10vh;
+    padding-bottom: 10vh;
+    line-height: 2em;
+    padding-left: 20px;
+    font-family: var(--fonte3);
+    font-size: 3.5vw;
+}
+
+.normal{
+    background-color: white;
+    color: rgba(65, 65, 65, 0.76);
+}
+
+.imagem{
+    background-color: rgba(65, 65, 65, 0.192);
+    color: aliceblue;
+    box-shadow: inset 6px 6px 13px 0px rgba(0, 0, 0, 0.685);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.imagem > p{
+    display: inline-block;
+    padding: 5px;
+    background-color: rgba(65, 65, 65, 0.644);
+    text-shadow: 2px 1px 0px rgba(0, 0, 0, 0.808);
+}
+
+section#img01{
+    background-image: url('../imagens/background001.jpg');
+    background-position: right center;
+}
+
+section#img02{
+    background-image: url('../imagens/background002.jpg');
+}
+
+
+footer{
+    background-color: rgba(65, 65, 65, 0.76);
+    color: aliceblue;
+    text-align: center;
+    padding: 15px;
+}
